@@ -1,0 +1,7 @@
+Hello World!
+
+Engenharia de Software
+Maria Eduarda de Oliveira Furini
+
+Código de teste da arquitetura pipe and filter 
+O sistema deve ler os dados de um arquivo, converter para maiusculas, remover espacos e escrever o resultado em um arquivo
